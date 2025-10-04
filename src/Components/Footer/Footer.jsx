@@ -2,7 +2,7 @@ import React from 'react';
 
 const Footer = () => {
     return (
-        <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 justify-between rounded-t-3xl">
+        <footer className="footer sm:footer-horizontal bg-neutral text-neutral-content p-10 justify-between ">
   <nav>
     <h6 className="footer-title">Services</h6>
     <a className="link link-hover">Branding</a>
